@@ -4,7 +4,7 @@
   "type": "module",
   "packageManager": "pnpm@10.32.0+sha512.9b2634bb3fed5601c33633f2d92593f506270a3963b8c51d2b2d6a828da615ce4e9deebef9614ccebbc13ac8d3c0f9c9ccceb583c69c8578436fa477dbb20d70",
   "engines": {
-    "node": ">=24",
+    "node": ">=26",
     "pnpm": ">=10"
   },
   "scripts": {
@@ -20,12 +20,12 @@
   },
   "pnpm": {
     "overrides": {
-      "@types/node": "24.13.6"
+      "@types/node": "26.6.10"
     }
   },
   "devDependencies": {
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
-    "@types/node": "^24.13.6",
+    "@types/node": "^26.6.10",
     "github-slugger": "^2.0.0",
     "marked": "^18.3.0",
     "prettier": "^3.10.1",
