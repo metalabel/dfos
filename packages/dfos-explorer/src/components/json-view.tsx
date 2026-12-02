@@ -58,7 +58,7 @@ const Node = (props: { name?: string | undefined; value: unknown; depth: number 
   const container = typeof value === 'object' && value !== null;
   const [open, setOpen] = useState(depth < AUTO_OPEN_DEPTH);
   const [shown, setShown] = useState(ENTRY_CAP);
-  const pad = { paddingLeft: depth * INDENT_PX };
+  const pad = { paddingLeft: `${depth * INDENT_PX}px` };
   const key = props.name !== undefined ? <span class="jv-key">{props.name}: </span> : null;
 
   if (!container) {
@@ -99,7 +99,7 @@ const Node = (props: { name?: string | undefined; value: unknown; depth: number 
             <Node key={k} name={arr ? undefined : k} value={v} depth={depth + 1} />
           ))}
           {hidden > 0 ? (
-            <div class="jv-row jv-more" style={{ paddingLeft: (depth + 1) * INDENT_PX }}>
+            <div class="jv-row jv-more" style={{ paddingLeft: `${(depth + 1) * INDENT_PX}px` }}>
               <button class="jv-more-btn" onClick={() => setShown((s) => s + ENTRY_CAP)}>
                 +{hidden} more {unit(hidden)} — reveal, or use raw json
               </button>

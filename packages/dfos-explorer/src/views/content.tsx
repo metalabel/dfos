@@ -659,7 +659,7 @@ const GrantsPanel = (props: {
             </tbody>
           </table>
           <ClientPager page={page} noun="grants" />
-          <div class="ck-note" style={{ marginTop: 8 }}>
+          <div class="ck-note" style={{ marginTop: '8px' }}>
             {props.indexed ? (
               <>
                 Relay-asserted index candidates — a standing <code>read</code> grant with audience{' '}
@@ -733,20 +733,20 @@ const DocPanel = (props: {
             <span class="lbl"> re-derived {short(doc.derivedCid)}</span>
           ) : null}
           {!props.verified && doc.derivedCid ? (
-            <div class="ck-note" style={{ marginTop: 4 }}>
+            <div class="ck-note" style={{ marginTop: '4px' }}>
               (comparison against the relay-asserted committed CID until the chain fold lands)
             </div>
           ) : null}
           {doc.parsed !== undefined ? (
-            <div style={{ marginTop: 8 }}>
+            <div style={{ marginTop: '8px' }}>
               <JsonView value={doc.parsed} />
             </div>
           ) : doc.pretty ? (
-            <pre style={{ whiteSpace: 'pre-wrap', margin: '8px 0 0', fontSize: 11 }}>
+            <pre style={{ whiteSpace: 'pre-wrap', margin: '8px 0 0', fontSize: '11px' }}>
               {doc.pretty}
             </pre>
           ) : doc.binary ? (
-            <div class="muted" style={{ marginTop: 6 }}>
+            <div class="muted" style={{ marginTop: '6px' }}>
               binary payload — not rendered
             </div>
           ) : null}
@@ -754,7 +754,7 @@ const DocPanel = (props: {
       ) : doc.blob.gated ? (
         <>
           <Pill state="warn">gated · HTTP {doc.blob.status}</Pill>
-          <div class="ck-note" style={{ marginTop: 6 }}>
+          <div class="ck-note" style={{ marginTop: '6px' }}>
             Document bytes are on the content plane and require a{' '}
             <Term word="standing public-read grant" def={GLOSSARY['standingGrant'] ?? ''} /> or an
             identity proof. The committed document CID above is verified, so you know exactly what
@@ -764,7 +764,7 @@ const DocPanel = (props: {
       ) : doc.blob.status === 404 ? (
         <>
           <Pill state="warn">not materialized · HTTP 404</Pill>
-          <div class="ck-note" style={{ marginTop: 6 }}>
+          <div class="ck-note" style={{ marginTop: '6px' }}>
             This relay proves the chain but does not hold (or does not serve) the bytes.
           </div>
         </>

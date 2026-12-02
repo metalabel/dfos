@@ -315,7 +315,7 @@ export const Search = () => {
           </span>
         ) : (
           <>
-            <div class="ck-note" style={{ marginBottom: 8 }}>
+            <div class="ck-note" style={{ marginBottom: '8px' }}>
               A relay-asserted case-insensitive substring over projected titles (<b>amber</b>,
               verified as each row folds). The query is <b>public-only by construction</b> — a
               non-public chain never projects a title, so one can never be reached this way.

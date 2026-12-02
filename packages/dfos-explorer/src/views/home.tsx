@@ -215,7 +215,7 @@ const DivergenceNotice = (props: { populated: boolean }) => {
 
   if (report?.verdict !== 'diverged') return null;
   return (
-    <div class="ck-note" style={{ marginTop: 8 }}>
+    <div class="ck-note" style={{ marginTop: '8px' }}>
       local data <Term word="diverges" def={GLOSSARY['localDivergence'] ?? ''} /> from the relays —
       operations counted here no longer resolve upstream. see <a href="#/sync">local sync</a>.
     </div>
@@ -435,7 +435,7 @@ const OperationsPanel = (props: {
         </span>
       }
     >
-      <div class="ck-note" style={{ marginBottom: 8 }}>
+      <div class="ck-note" style={{ marginBottom: '8px' }}>
         {source === 'index' ? (
           <>
             The most recent operations the relay has accepted, straight off its{' '}
@@ -481,7 +481,7 @@ const OperationsPanel = (props: {
       </div>
 
       {indexOk || synced ? (
-        <div class="filters" style={{ marginBottom: 8 }}>
+        <div class="filters" style={{ marginBottom: '8px' }}>
           {indexOk ? (
             <button class={source === 'index' ? 'on' : ''} onClick={() => pick('')}>
               newest on the network
@@ -645,7 +645,7 @@ const PostsPanel = (props: { indexed: boolean | null; ordered: boolean | null })
       }
     >
       {gatedPresent === true ? (
-        <div class="filters" style={{ marginBottom: 8 }}>
+        <div class="filters" style={{ marginBottom: '8px' }}>
           <button class={publicOnly ? 'on' : ''} onClick={toggle}>
             public only
           </button>
@@ -657,7 +657,7 @@ const PostsPanel = (props: { indexed: boolean | null; ordered: boolean | null })
         </div>
       ) : null}
       {!ordered && props.ordered !== null ? (
-        <div class="ck-note" style={{ marginBottom: 8 }}>
+        <div class="ck-note" style={{ marginBottom: '8px' }}>
           this relay doesn’t honour <code>order=</code>, so these are in the index’s lexical order,
           not by recency — the explorer won’t relabel one as the other.
         </div>
@@ -705,7 +705,7 @@ const PostsPanel = (props: { indexed: boolean | null; ordered: boolean | null })
         onPrev={index.prev}
         onNext={index.next}
       />
-      <div class="lbl" style={{ marginTop: 8 }}>
+      <div class="lbl" style={{ marginTop: '8px' }}>
         <a href="#/documents">browse every public document →</a>
       </div>
     </Panel>

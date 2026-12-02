@@ -20,7 +20,7 @@ export const ProvenanceLine = (props: { provenance: Provenance }) => {
   const p = props.provenance;
   const okCount = p.responses.filter((r) => r.ok).length;
   return (
-    <div class="ck-note" style={{ marginTop: 8 }}>
+    <div class="ck-note" style={{ marginTop: '8px' }}>
       <span class="lbl">provenance</span> {p.fromCache ? 'cache-first (verified prefix), ' : ''}
       {p.answeredBy ? `answered by ${hostOf(p.answeredBy)}` : 'no relay answered'}
       {p.responses.length > 1 ? (
@@ -77,7 +77,7 @@ export const ProvenancePanel = (props: { provenance: Provenance }) => {
           ))}
         </tbody>
       </table>
-      <div class="ck-note" style={{ marginTop: 8 }}>
+      <div class="ck-note" style={{ marginTop: '8px' }}>
         {p.fromCache ? 'Served cache-first from the verified prefix. ' : ''}
         {p.agreed ? (
           digests.size > 1 ? (

@@ -105,8 +105,8 @@ export const BrowseArtifacts = () => {
         </>
       }
     >
-      <div class="filters" style={{ marginBottom: 8 }}>
-        <span class="lbl" style={{ marginRight: 2 }}>
+      <div class="filters" style={{ marginBottom: '8px' }}>
+        <span class="lbl" style={{ marginRight: '2px' }}>
           order
         </span>
         <button class={order === 'createdAt.desc' ? 'on' : ''} onClick={() => pick('')}>
@@ -120,7 +120,7 @@ export const BrowseArtifacts = () => {
         </button>
       </div>
       {order === 'ingestedAt.desc' ? (
-        <div class="ck-note" style={{ marginBottom: 8 }}>
+        <div class="ck-note" style={{ marginBottom: '8px' }}>
           <code>ingestedAt</code> is when <i>this relay</i> accepted the artifact — browse
           chronology, local by definition, and not comparable across relays. <code>createdAt</code>{' '}
           is the timestamp the signer claimed.

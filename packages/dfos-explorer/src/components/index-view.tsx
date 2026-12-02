@@ -125,20 +125,20 @@ export const IndexPanel = (props: { contentId: string; rows: OpRow[] }) => {
             </>
           )}
           {folded.gaps.length > 0 ? (
-            <div class="ck-note" style={{ marginTop: 8 }}>
+            <div class="ck-note" style={{ marginTop: '8px' }}>
               <span class="err">coverage gap:</span> {folded.gaps.length} op document(s) could not
               be read ({folded.gaps.map((g) => `${short(g.opCid)} — ${g.reason}`).join('; ')}). The
               map above folds the READABLE docs only — it may differ from the complete fold.
             </div>
           ) : null}
-          <details style={{ marginTop: 10 }}>
+          <details style={{ marginTop: '10px' }}>
             <summary>delta history · {folded.docs.length} index doc(s)</summary>
-            <div style={{ marginTop: 6 }}>
+            <div style={{ marginTop: '6px' }}>
               {folded.docs.map((doc) => (
-                <div key={doc.opCid} style={{ marginBottom: 8 }}>
+                <div key={doc.opCid} style={{ marginBottom: '8px' }}>
                   <span class="lbl">op</span> <OpLink cid={doc.opCid} />{' '}
                   <span class="muted">{doc.createdAt}</span>
-                  <ul class="checks" style={{ marginTop: 2 }}>
+                  <ul class="checks" style={{ marginTop: '2px' }}>
                     {doc.deltas.map((delta, i) => {
                       const d = delta as { op?: string; key?: string; value?: IndexEntry };
                       const known = d.op === 'set' || d.op === 'remove';

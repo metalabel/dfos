@@ -1015,7 +1015,7 @@ const LedgerLoadMore = (props: {
   lane: { err: boolean; loadingMore: boolean };
   onLoadMore: () => void;
 }) => (
-  <div style={{ marginTop: 8 }}>
+  <div style={{ marginTop: '8px' }}>
     <button onClick={props.onLoadMore} disabled={props.lane.loadingMore}>
       {props.lane.loadingMore ? 'loading…' : 'load more'}
     </button>{' '}
@@ -1110,7 +1110,7 @@ const LedgerContentTable = (props: {
         </tbody>
       </table>
       <ClientPager page={page} noun="chains" />
-      <div class="ck-note" style={{ marginTop: 8 }}>
+      <div class="ck-note" style={{ marginTop: '8px' }}>
         {ledgerCountPhrase(counts.total, 'chain', more)} — {counts.publicCount} public ·{' '}
         {counts.gatedCount} gated. relay-asserted index hints — open a chain to fold its proof.
       </div>
@@ -1154,7 +1154,7 @@ const ActorLedger = (props: {
     tab === 'issued' && !props.credFromRelayIndex ? 'from local index' : 'relay index · attributed';
   return (
     <Panel title="actor ledger" right={<span class="lbl">{rightLabel}</span>}>
-      <div class="filters" style={{ marginBottom: 10 }}>
+      <div class="filters" style={{ marginBottom: '10px' }}>
         <button class={tab === 'created' ? 'on' : ''} onClick={() => setTab('created')}>
           created{laneCnt(props.created)}
         </button>
@@ -1249,7 +1249,7 @@ const WitnessedTable = (props: {
   if (props.indexed !== true) return <span class="muted">requires an index-capable relay.</span>;
   const filters =
     props.relations.length > 0 ? (
-      <div class="filters" style={{ marginBottom: 8 }}>
+      <div class="filters" style={{ marginBottom: '8px' }}>
         <span class="lbl">relation</span>
         {props.relations.map((relation) => (
           <button
@@ -1318,7 +1318,7 @@ const WitnessedTable = (props: {
         </tbody>
       </table>
       <ClientPager page={page} noun="countersignatures" />
-      <div class="ck-note" style={{ marginTop: 8 }}>
+      <div class="ck-note" style={{ marginTop: '8px' }}>
         {ledgerCountPhrase(rows.length, 'countersignature', more)}. relay-asserted index hints —
         open a witnessed op to fold its countersignature proof.
       </div>
@@ -1409,7 +1409,7 @@ const IssuedTable = (props: {
       <ClientPager page={page} noun="credentials" />
       {credFromRelayIndex ? (
         <>
-          <div class="ck-note" style={{ marginTop: 8 }}>
+          <div class="ck-note" style={{ marginTop: '8px' }}>
             {ledgerCountPhrase(credSource.length, 'credential', more)}. relay-asserted index hints —
             open a credential to fold its signature and authority.
           </div>
@@ -1848,7 +1848,7 @@ const IdentityProfile = (props: { anchor: string | null; chainVerified: boolean 
         </div>
         <div class="profile-desc">{card.detail}</div>
         {card.reason ? <div class="ck-note">{card.reason}</div> : null}
-        <div class="bar" style={{ marginTop: 8 }}>
+        <div class="bar" style={{ marginTop: '8px' }}>
           <button onClick={() => setReresolve((n) => n + 1)}>retry</button>
         </div>
       </div>
@@ -1927,7 +1927,7 @@ const BindingNextStep = (props: { verdict: BindingVerdict; onRecheck: () => void
   if (kind === 'bound') return null;
   const setupShaped = kind === 'stale' || kind === 'none';
   return (
-    <div class="ck-note" style={{ marginTop: 10 }}>
+    <div class="ck-note" style={{ marginTop: '10px' }}>
       {setupShaped ? (
         <>
           if this is your domain, the <DocsLink href={SETUP_GUIDE}>setup guide ↗</DocsLink> covers
@@ -2064,13 +2064,13 @@ const OriginBindingPanel = (props: {
       </Checks>
 
       {verdict?.kind === 'stale' ? (
-        <div class="ck-note" style={{ marginTop: 10 }}>
+        <div class="ck-note" style={{ marginTop: '10px' }}>
           The domain is <b>silent</b>, not contradicting — DNS and web hosting fail routinely and
           recover routinely, so staleness is legal. It is not a claim that the binding is wrong.
         </div>
       ) : null}
       {verdict?.kind === 'broken' ? (
-        <div class="ck-note" style={{ marginTop: 10 }}>
+        <div class="ck-note" style={{ marginTop: '10px' }}>
           {verdict.details.join(' · ')}. A domain that answers with something else contradicts this
           identity's claim — the identity and its history are untouched, only the domain claim is
           contradicted.
@@ -2114,14 +2114,14 @@ interface VoidRow {
  * No advice, no severity, no verdict — the facts are enough to act on.
  */
 const VoidKeysNote = (props: { voids: readonly VoidRow[] }) => (
-  <div class="ck-note" style={{ marginTop: 12 }}>
+  <div class="ck-note" style={{ marginTop: '12px' }}>
     <b>declared, not proved</b> — this chain names these key roles and carries no{' '}
     <Term word="key proof" def={GLOSSARY['keyProved'] ?? ''} /> for them, so they are not part of
     this identity's keys: they do not resolve, they do not appear in its DID document, and they sign
     nothing for it. The operations that name them are valid and so is the chain — only the
     memberships are absent. An operation that names the key again and carries its key proof puts the
     membership into effect.
-    <table style={{ marginTop: 8 }}>
+    <table style={{ marginTop: '8px' }}>
       <thead>
         <tr>
           <th>public key</th>
@@ -2269,7 +2269,7 @@ const ServicesPanel = (props: { services: ServiceEntry[]; claim: OriginClaim }) 
         deliberately not `broken` — nobody is being contradicted, the claim is
         simply unreadable. So the binding panel is absent and this says why. */}
       {props.claim.kind === 'ambiguous' ? (
-        <div class="ck-note" style={{ marginBottom: 10 }}>
+        <div class="ck-note" style={{ marginBottom: '10px' }}>
           ⚠ {props.claim.count} <code>DfosOrigin</code> entries — an identity claims at most one
           canonical domain, so this set claims <b>no</b> origin binding at all.
         </div>

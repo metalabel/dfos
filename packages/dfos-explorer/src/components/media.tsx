@@ -121,7 +121,7 @@ export const MediaPanel = (props: { title: string; media: MediaObject }) => {
           </>
         ) : null}
       </div>
-      <div style={{ marginTop: 8 }}>
+      <div style={{ marginTop: '8px' }}>
         {!safeHref ? (
           <span class="ck-note">
             No usable fetch hint — bytes are not addressable from here.{' '}
@@ -146,18 +146,18 @@ export const MediaPanel = (props: { title: string; media: MediaObject }) => {
               {fetched.bytes} bytes{fetched.mediaType ? ` · ${fetched.mediaType}` : ''}
             </span>
             {fetched.objectUrl ? (
-              <div style={{ marginTop: 8 }}>
+              <div style={{ marginTop: '8px' }}>
                 <img
                   src={fetched.objectUrl}
                   alt="media preview (verified bytes)"
-                  style={{ maxWidth: 160, maxHeight: 160, border: '1px solid var(--line)' }}
+                  style={{ maxWidth: '160px', maxHeight: '160px', border: '1px solid var(--line)' }}
                 />
               </div>
             ) : null}
           </>
         )}
       </div>
-      <div class="ck-note" style={{ marginTop: 8 }}>
+      <div class="ck-note" style={{ marginTop: '8px' }}>
         <Term word="media" def={GLOSSARY['media'] ?? ''} />
       </div>
     </Panel>
