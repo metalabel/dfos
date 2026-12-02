@@ -247,7 +247,7 @@ const Divergence = (props: { counts: Counts }) => {
         </button>
       </div>
 
-      <div class="ck-note" style={{ marginTop: 8 }}>
+      <div class="ck-note" style={{ marginTop: '8px' }}>
         {!populated ? (
           <>Nothing synced yet — there is nothing to compare.</>
         ) : checking && !report ? (
@@ -325,7 +325,7 @@ const Reset = (props: { counts: Counts; onCleared: () => void }) => {
         it back. What you lose is time: a full re-sync has to page the whole log again.
       </div>
 
-      <div class="bar" style={{ marginTop: 8 }}>
+      <div class="bar" style={{ marginTop: '8px' }}>
         {busy ? (
           <>
             <button disabled>reset local data</button>

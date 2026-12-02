@@ -759,7 +759,7 @@ const OriginBindingPanel = (props: {
       {binding.kind === 'bound' ? (
         // the two well-known documents are constantly mistaken for one another,
         // and this page now checks both — so name which is which, here, once.
-        <div class="ck-note" style={{ marginTop: 10 }}>
+        <div class="ck-note" style={{ marginTop: '10px' }}>
           This is the <Term word="domain attestation" def={GLOSSARY['domainAttestation'] ?? ''} /> (
           <code>dfos-did</code> / <code>_dfos</code> TXT), checked against the identity's signed
           chain. The block below checks this domain's{' '}
@@ -769,14 +769,14 @@ const OriginBindingPanel = (props: {
         </div>
       ) : null}
       {binding.kind === 'broken' ? (
-        <div class="ck-note" style={{ marginTop: 10 }}>
+        <div class="ck-note" style={{ marginTop: '10px' }}>
           {binding.details.join(' · ')}. A domain that answers with something else contradicts the
           identity's claim — the identity and its history are untouched, only the domain claim is
           contradicted.
         </div>
       ) : null}
       {binding.kind === 'chain-unavailable' ? (
-        <div class="ck-note" style={{ marginTop: 10 }}>
+        <div class="ck-note" style={{ marginTop: '10px' }}>
           The domain's half was read; the chain half was not. Add a relay that serves this identity
           — or check it later — and the walk completes. Nothing here is a statement that the binding
           is wrong.
@@ -855,7 +855,7 @@ const BindingChainChecks = (props: { binding: DomainBinding }) => {
 const BindingNextStep = (props: { binding: DomainBinding; onRecheck: () => void }) => {
   if (props.binding.kind === 'bound') return null;
   return (
-    <div class="ck-note" style={{ marginTop: 10 }}>
+    <div class="ck-note" style={{ marginTop: '10px' }}>
       {props.binding.kind === 'no-chain-claim' ? (
         <>
           if this is your domain, the <DocsLink href={SETUP_GUIDE}>setup guide ↗</DocsLink> covers
@@ -1045,7 +1045,7 @@ const DomainApp = (props: {
       </Checks>
 
       {verdict.kind === 'unreachable' && verdict.proxyDown ? (
-        <div class="ck-note" style={{ marginTop: 10 }}>
+        <div class="ck-note" style={{ marginTop: '10px' }}>
           The explorer reaches third-party origins through a stateless serverless route, because
           origins don't reliably send CORS headers on well-knowns. That route isn't answering here
           (it does not exist on a local <code>vite dev</code> server), so this says nothing about{' '}
@@ -1086,7 +1086,7 @@ const RelationalLine = (props: { binding: BindingBeat; proven: OriginVerified | 
   // byte-exact, like every other DID comparison in this codebase
   const same = binding.binding.did === proven.did;
   return (
-    <div class="ck-note" style={{ marginTop: 10 }}>
+    <div class="ck-note" style={{ marginTop: '10px' }}>
       {same
         ? 'the app’s identity is the same identity this domain is bound to.'
         : 'the app’s identity is a different identity than the one bound to this domain — ordinary: an organization binds the domain, and an app carries its own identity.'}
@@ -1116,7 +1116,7 @@ const NextStep = (props: { verdict: DomainVerdict; onRecheck: () => void }) => {
   if (props.verdict.kind === 'verified') return null;
   const hint = SETUP_HINT[props.verdict.kind];
   return (
-    <div class="ck-note" style={{ marginTop: 10 }}>
+    <div class="ck-note" style={{ marginTop: '10px' }}>
       {hint !== undefined ? (
         <>
           if this is your domain, the <DocsLink href={SETUP_GUIDE}>setup guide ↗</DocsLink> {hint}.
@@ -1200,12 +1200,12 @@ const RelayChecks = (props: { relay: RelayBeat; comparison: LogComparison | null
  *  framing line stays attached to the claims it qualifies. */
 const AppClaims = (props: { app: AppDescription }) => (
   <>
-    <div class="ck-note" style={{ marginTop: 14 }}>
+    <div class="ck-note" style={{ marginTop: '14px' }}>
       The document's contents, <b>as served</b>. Nothing vouches for <code>name</code> — an
       application naming itself anything is not evidence of anything; the domain that served the
       file is the binding that matters.
     </div>
-    <div class="kv" style={{ marginTop: 8 }}>
+    <div class="kv" style={{ marginTop: '8px' }}>
       <div class="k">name</div>
       <div class="v">
         {props.app.name !== undefined ? (

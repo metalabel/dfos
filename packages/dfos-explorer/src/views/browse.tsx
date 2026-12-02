@@ -106,7 +106,7 @@ const AvailableHint = (props: { available: number | undefined; localCount: numbe
   const { available } = props;
   if (available === undefined || available <= props.localCount) return null;
   return (
-    <div class="ck-note" style={{ marginBottom: 8 }}>
+    <div class="ck-note" style={{ marginBottom: '8px' }}>
       ~{fmtCount(available)} advertised across your relays (relay-asserted) —{' '}
       <b>sync the full log</b> to browse them locally. Completeness is never proven; this is a hint,
       not a promise.
@@ -150,7 +150,7 @@ const IndexUnavailable = (props: { noun: string; loading: boolean; onRetry: () =
 /** The relay index errored but a synced local corpus exists — show the local
  *  table and say so, rather than a blank or a false-empty. */
 const FellBackNote = () => (
-  <div class="ck-note" style={{ marginBottom: 8 }}>
+  <div class="ck-note" style={{ marginBottom: '8px' }}>
     relay index unavailable — showing your synced local index.
   </div>
 );
@@ -229,7 +229,7 @@ const IndexIdentitiesLight = (props: {
         </table>
       )}
       {needle ? (
-        <div class="ck-note" style={{ marginTop: 8 }}>
+        <div class="ck-note" style={{ marginTop: '8px' }}>
           A relay-asserted case-insensitive substring over projected profile names (<b>amber</b>,
           verified as each row folds). Completeness is never proven; a deep-sync of the full log
           audits for names the relay withheld.
@@ -444,7 +444,7 @@ export const BrowseIdentities = () => {
       }
     >
       {indexed !== true ? <AvailableHint available={available} localCount={total} /> : null}
-      <div class="bar" style={{ marginBottom: 8 }}>
+      <div class="bar" style={{ marginBottom: '8px' }}>
         <input
           placeholder="search names…"
           style={{ flex: 1 }}
@@ -453,14 +453,14 @@ export const BrowseIdentities = () => {
         />
       </div>
       {indexed !== true && result && result.gatedCount > 0 ? (
-        <div class="filters" style={{ marginBottom: 8 }}>
+        <div class="filters" style={{ marginBottom: '8px' }}>
           <button class={includeGated ? 'on' : ''} onClick={() => setIncludeGated((v) => !v)}>
             {includeGated ? 'hide' : 'show'} {fmtCount(result.gatedCount)} without a public profile
           </button>
         </div>
       ) : null}
       {mode === 'index' ? (
-        <div class="filters" style={{ marginBottom: 8 }}>
+        <div class="filters" style={{ marginBottom: '8px' }}>
           <button
             class={includeNoProfile ? 'on' : ''}
             onClick={() => setNpParam(includeNoProfile ? '' : '1')}
@@ -475,7 +475,7 @@ export const BrowseIdentities = () => {
         </div>
       ) : null}
       {mode === 'index' && includeNoProfile && nameContains ? (
-        <div class="ck-note" style={{ marginBottom: 8 }}>
+        <div class="ck-note" style={{ marginBottom: '8px' }}>
           a name search cannot reach these: the relay never projects a non-public profile's name, so
           there is no name for the filter to match. Clear the search to enumerate them.
         </div>
@@ -524,7 +524,7 @@ export const BrowseIdentities = () => {
           </table>
           <ClientPager page={localPage} noun="identities" />
           {result.matched > result.rows.length ? (
-            <div class="ck-note" style={{ marginTop: 8 }}>
+            <div class="ck-note" style={{ marginTop: '8px' }}>
               showing {fmtCount(result.rows.length)} of {fmtCount(result.matched)} — narrow the
               search to see more.
             </div>
@@ -645,7 +645,7 @@ export const BrowseDocuments = () => {
       ) : null}
 
       {indexed !== true && result && result.unresolvedCount > 0 ? (
-        <div class="ck-note" style={{ marginBottom: 8 }}>
+        <div class="ck-note" style={{ marginBottom: '8px' }}>
           {fmtCount(result.unresolvedCount)} content chain(s) not yet resolved.{' '}
           {resolving ? (
             <>
@@ -658,7 +658,7 @@ export const BrowseDocuments = () => {
       ) : null}
 
       {indexed !== true && result && result.gatedCount > 0 ? (
-        <div class="filters" style={{ marginBottom: 8 }}>
+        <div class="filters" style={{ marginBottom: '8px' }}>
           <button class={includeGated ? 'on' : ''} onClick={() => setIncludeGated((v) => !v)}>
             {includeGated ? 'hide' : 'show'} {fmtCount(result.gatedCount)} gated / private
           </button>
@@ -670,8 +670,8 @@ export const BrowseDocuments = () => {
           honour `order=` (pre-iteration-2 UX): offering recency there would just
           relabel lexical rows. */}
       {mode === 'index' && ordered ? (
-        <div class="filters" style={{ marginBottom: 8 }}>
-          <span class="lbl" style={{ marginRight: 2 }}>
+        <div class="filters" style={{ marginBottom: '8px' }}>
+          <span class="lbl" style={{ marginRight: '2px' }}>
             order
           </span>
           <button class={order === 'genesisAt.desc' ? 'on' : ''} onClick={() => setOrderParam('')}>
@@ -686,7 +686,7 @@ export const BrowseDocuments = () => {
         </div>
       ) : null}
       {mode === 'index' && ordered && order === 'headAt.desc' ? (
-        <div class="ck-note" style={{ marginBottom: 8 }}>
+        <div class="ck-note" style={{ marginBottom: '8px' }}>
           <code>headAt.desc</code> sorts by author-claimed head time — a recency feed. It is
           eventually-fresh: a chain updated mid-scroll moves to the top of a fresher enumeration, so
           refresh from the top; completeness stays the job of the lexical order or a deep-sync.
@@ -696,7 +696,7 @@ export const BrowseDocuments = () => {
       {/* $schema facet — only once the corpus shows more than one type (a single-
           schema corpus needs no filter). Chips gate exactly like the toggle above. */}
       {mode === 'index' && schemas.length > 1 ? (
-        <div class="filters" style={{ marginBottom: 8 }}>
+        <div class="filters" style={{ marginBottom: '8px' }}>
           <button class={schema === '' ? 'on' : ''} onClick={() => setSchema('')}>
             all types
           </button>
@@ -708,7 +708,7 @@ export const BrowseDocuments = () => {
         </div>
       ) : null}
       {mode === 'index' && schema !== '' ? (
-        <div class="ck-note" style={{ marginBottom: 8 }}>
+        <div class="ck-note" style={{ marginBottom: '8px' }}>
           filtering by <code>$schema</code> server-side — options are the schemas seen so far;
           select one to page all of that type.
         </div>
@@ -785,7 +785,7 @@ export const BrowseDocuments = () => {
           </table>
           <ClientPager page={localPage} noun="documents" />
           {result && result.matched > result.rows.length ? (
-            <div class="ck-note" style={{ marginTop: 8 }}>
+            <div class="ck-note" style={{ marginTop: '8px' }}>
               showing {fmtCount(result.rows.length)} of {fmtCount(result.matched)}.
             </div>
           ) : null}

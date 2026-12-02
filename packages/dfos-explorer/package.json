@@ -28,7 +28,7 @@
     "@metalabel/dfos-protocol": "workspace:*",
     "@metalabel/dfos-web-relay": "workspace:*",
     "multiformats": "^14.0.8",
-    "preact": "^10.29.8"
+    "preact": "^11.2.0"
   },
   "devDependencies": {
     "ajv": "^8.20.0",

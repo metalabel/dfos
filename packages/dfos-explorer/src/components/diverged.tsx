@@ -87,7 +87,7 @@ export const DivergedPanel = (props: { err: DivergenceError; onDiscarded: () => 
         reading is yours.
       </div>
 
-      <div class="kv" style={{ marginTop: 8 }}>
+      <div class="kv" style={{ marginTop: '8px' }}>
         <div class="k">
           chain <span class="lbl">{chainType}</span>
         </div>
@@ -120,14 +120,14 @@ export const DivergedPanel = (props: { err: DivergenceError; onDiscarded: () => 
         ) : null}
       </div>
 
-      <div class="ck-note" style={{ marginTop: 8 }}>
+      <div class="ck-note" style={{ marginTop: '8px' }}>
         Discarding drops this browser’s verified prefix for <b>this chain alone</b> — no other
         chain, none of the synced operation log, and nothing on any relay. The next read folds from
         the genesis operation and recomputes every signature and CID, so whatever the relays serve
         has to prove itself from scratch.
       </div>
 
-      <div class="bar" style={{ marginTop: 8 }}>
+      <div class="bar" style={{ marginTop: '8px' }}>
         <button class="primary" onClick={() => void discard()} disabled={working}>
           {working ? 'discarding…' : 'discard this chain’s local pin and re-verify'}
         </button>

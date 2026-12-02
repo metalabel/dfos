@@ -113,7 +113,7 @@ const RelayStatsBlock = (props: { stats: RelayStats; peers: string[] }) => {
         </div>
       ) : null}
       {counts ? (
-        <div class="caps" style={{ marginTop: 6 }}>
+        <div class="caps" style={{ marginTop: '6px' }}>
           {KIND_ORDER.map((k) => (
             <span key={k} class="k-role" title={`${k} operations`}>
               {k} {fmtCount(counts[k] ?? 0)}
@@ -299,7 +299,7 @@ export const Relays = () => {
             <RelayCard key={url} url={url} health={health.get(url)} />
           ))}
         </div>
-        <div class="bar" style={{ marginTop: 12 }}>
+        <div class="bar" style={{ marginTop: '12px' }}>
           <input
             placeholder="add relay url…"
             style={{ flex: 1 }}
@@ -312,11 +312,11 @@ export const Relays = () => {
           <button onClick={add}>add</button>
         </div>
         {error ? (
-          <div class="err" style={{ marginTop: 6 }}>
+          <div class="err" style={{ marginTop: '6px' }}>
             {error}
           </div>
         ) : null}
-        <div class="lbl" style={{ marginTop: 10 }}>
+        <div class="lbl" style={{ marginTop: '10px' }}>
           default seed: {DEFAULT_RELAYS.join(', ')} — remove it any time.
         </div>
       </Panel>
@@ -334,7 +334,7 @@ export const Relays = () => {
             </button>
           ))}
         </div>
-        <div class="ck-note" style={{ marginTop: 8 }}>
+        <div class="ck-note" style={{ marginTop: '8px' }}>
           How many distinct relays must return <b>byte-identical</b> answers before a read counts as
           agreed — convergence evidence across an untrusted set, never completeness proof.
         </div>

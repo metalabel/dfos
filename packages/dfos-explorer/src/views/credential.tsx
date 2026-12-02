@@ -216,7 +216,7 @@ export const Credential = (props: { cid: string }) => {
           <div class="k">relay served</div>
           <div class="v err">{bindError}</div>
         </div>
-        <div class="ck-note" style={{ marginTop: 8 }}>
+        <div class="ck-note" style={{ marginTop: '8px' }}>
           A relay returned a credential whose bytes hash to a DIFFERENT CID than the one requested —
           it is not the credential at this address. Not rendering it as this CID.
         </div>
@@ -297,7 +297,7 @@ export const Credential = (props: { cid: string }) => {
             {p.prf && p.prf.length > 0 ? `${p.prf.length} hop(s)` : 'root — self-issued, no parent'}
           </div>
         </div>
-        <div class="ck-note" style={{ marginTop: 8 }}>
+        <div class="ck-note" style={{ marginTop: '8px' }}>
           {p.aud === '*' ? 'Anyone' : short(p.aud, 16, 4)} may <b>{actions || '—'}</b>{' '}
           <ResourceLabel resource={firstAtt?.resource ?? '?'} />
           {p.att.length > 1 ? <span class="muted"> (+{p.att.length - 1} more)</span> : null},
@@ -429,7 +429,7 @@ export const Credential = (props: { cid: string }) => {
               ))}
             </tbody>
           </table>
-          <div class="ck-note" style={{ marginTop: 6 }}>
+          <div class="ck-note" style={{ marginTop: '6px' }}>
             Each hop attenuates its parent — scope narrows, expiry never extends.
           </div>
         </Panel>
@@ -452,7 +452,7 @@ export const Credential = (props: { cid: string }) => {
             <Pill state={anyFeedLive ? 'warn' : 'warn'}>
               {anyFeedLive ? 'not observed' : 'unknown — no feed available'}
             </Pill>
-            <table style={{ marginTop: 8 }}>
+            <table style={{ marginTop: '8px' }}>
               <thead>
                 <tr>
                   <th>relay</th>
@@ -480,7 +480,7 @@ export const Credential = (props: { cid: string }) => {
                 ))}
               </tbody>
             </table>
-            <div class="ck-note" style={{ marginTop: 6 }}>
+            <div class="ck-note" style={{ marginTop: '6px' }}>
               A relay can only attest to what it has ingested, and can withhold — a negative answer
               is honest absence-of-evidence, never proof of validity. Any positive answer is
               re-verified in the tab (signature, CID, issuer binding) before it is believed.

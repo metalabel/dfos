@@ -418,7 +418,7 @@ export const Op = (props: { cid: string }) => {
           </>
         }
       >
-        <div style={{ marginBottom: 8 }}>
+        <div style={{ marginBottom: '8px' }}>
           {typeof payload['type'] === 'string' && payload['type'] !== op?.kind ? (
             <OpType type={payload['type']} />
           ) : null}{' '}
@@ -496,9 +496,9 @@ export const Op = (props: { cid: string }) => {
               <PayloadRow key={key} k={key} value={value} kind={op.kind} />
             ))}
           </div>
-          <details style={{ marginTop: 8 }}>
+          <details style={{ marginTop: '8px' }}>
             <summary>payload json</summary>
-            <div style={{ marginTop: 6 }}>
+            <div style={{ marginTop: '6px' }}>
               <JsonView value={payload} />
             </div>
           </details>
@@ -514,7 +514,7 @@ export const Op = (props: { cid: string }) => {
             </span>
           }
         >
-          <div class="ck-note" style={{ marginBottom: 8 }}>
+          <div class="ck-note" style={{ marginBottom: '8px' }}>
             {isStandalone ? (
               <>
                 A standalone statement carries a signature and a self-certifying CID. To prove the
@@ -626,7 +626,7 @@ export const Op = (props: { cid: string }) => {
           />
           <div
             class="nav"
-            style={{ display: 'flex', justifyContent: 'space-between', marginTop: 8 }}
+            style={{ display: 'flex', justifyContent: 'space-between', marginTop: '8px' }}
           >
             {chain.previous ? (
               <a href={`#/op/${chain.previous}`}>← previous op</a>
@@ -813,14 +813,14 @@ const AuthorizationRow = (props: { token: string }) => {
       ) : (
         <DidLink did={summary.aud} />
       )}
-      <div style={{ marginTop: 2 }}>
+      <div style={{ marginTop: '2px' }}>
         {summary.att.map((a, i) => (
           <span key={i} class="k-role">
             {a.action} · <AuthResource resource={a.resource} />
           </span>
         ))}
       </div>
-      <div class="lbl" style={{ marginTop: 2 }}>
+      <div class="lbl" style={{ marginTop: '2px' }}>
         valid {fmtUnixDate(summary.iat)} → {fmtUnixDate(summary.exp)} ·{' '}
         {cid === undefined ? (
           'deriving credential id…'

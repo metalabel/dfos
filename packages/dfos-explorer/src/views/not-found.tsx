@@ -38,7 +38,7 @@ export const NotFound = (props: { kind: string; id: string; claim?: ClaimResult 
           : 'not resolvable'}
       </div>
     </div>
-    <div class="ck-note" style={{ marginTop: 8 }}>
+    <div class="ck-note" style={{ marginTop: '8px' }}>
       {props.claim?.gated
         ? 'gated · this resource is on the content plane and needs authorization'
         : absenceNote(props.kind)}

@@ -86,7 +86,7 @@ export const useVerifyOnVisible = <T extends HTMLElement>(
  *  the relay index, promoted as your tab folds them, and deep sync is the audit
  *  stance that detects omission. */
 export const IndexLightNote = () => (
-  <div class="ck-note" style={{ marginBottom: 8 }}>
+  <div class="ck-note" style={{ marginBottom: '8px' }}>
     Live rows from the relay’s <Term word="index" def={GLOSSARY['indexLight'] ?? ''} /> — each is an{' '}
     <b>attributed</b> hint. As a row scrolls into view your tab folds its chain and the badge greens
     on its <b>structural facts</b> (signatures, op count, deletion). A projected{' '}

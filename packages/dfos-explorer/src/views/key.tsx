@@ -260,7 +260,7 @@ const ProvedPanel = (props: { multibase: string; indexed: boolean | null }) => {
           rather than applying it — or could not be reached to check. Asking one of them anyway
           would present every identity it holds as one that proved this key.
         </span>
-        <div class="ck-note" style={{ marginTop: 10 }}>
+        <div class="ck-note" style={{ marginTop: '10px' }}>
           The filter is served by <code>web-relay</code> 0.39.0 and later. Add a relay whose index
           honours it on the <a href="#/relays">relays</a> page.
         </div>
@@ -462,7 +462,7 @@ const SignedPanel = (props: { multibase: string; indexed: boolean | null }) => {
           <code>signerKey=</code> filter rather than applying it — or could not be reached to check.
           Asking one of them anyway would present every operation it holds as one this key signed.
         </span>
-        <div class="ck-note" style={{ marginTop: 10 }}>
+        <div class="ck-note" style={{ marginTop: '10px' }}>
           So this key’s signings cannot be counted here, and the{' '}
           <b title={CHAIN_OPS_DEF}>chain ops</b> column above is not a stand-in — it counts each
           matched identity’s whole chain, by any of its keys. Add a relay whose operations index
