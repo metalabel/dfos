@@ -281,6 +281,22 @@ corpus accepts.
 
 - **A holder of your keys.** A compromised custody service or a stolen device
   signs as you, and the chain cannot tell the difference.
+- **A break of the signature algorithm.** Ed25519 is the only signature
+  algorithm, there is no algorithm agility, and an operation's `version` is
+  exactly `1`, so nothing in this corpus moves an identity to another algorithm
+  ([PROTOCOL, Signature verification profile](https://protocol.dfos.com/spec#signature-verification-profile),
+  [Operation versioning](https://protocol.dfos.com/spec#operation-versioning);
+  [DID-METHOD §6.5](https://protocol.dfos.com/did-method#65-algorithms)). There
+  is no key pre-rotation, so nothing commits in advance to a key an attacker
+  lacks ([DID-METHOD §6.2](https://protocol.dfos.com/did-method#62-key-compromise)).
+  If Ed25519 signatures could be forged, authorship would stop being verifiable,
+  a forged controller signature could update, delete, and restore any identity,
+  and every controller key a chain has ever declared could open a second view
+  from the position it held, as a rotated-out key can. Identifiers and CIDs are
+  SHA-256 derivations and do not depend on the signature algorithm
+  ([PROTOCOL, Addressing](https://protocol.dfos.com/spec#addressing)). The
+  protocol does not encrypt, so a forged signature decrypts nothing
+  ([RELAY, Two planes](https://protocol.dfos.com/relay#two-planes)).
 - **A host of your plaintext.** There is no end-to-end encryption, so a host that
   reads or leaks what it stores is outside what any protocol rule reaches. The
   TLS terminator or CDN in front of a relay sees what the relay serves.
