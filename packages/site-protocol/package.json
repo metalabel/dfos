@@ -14,17 +14,17 @@
     "typecheck": "astro check"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@metalabel/dfos-protocol": "workspace:*",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "github-slugger": "^2.0.0",
-    "marked": "^18.3.0",
+    "marked": "^18.4.0",
     "shiki": "^4.6.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@emnapi/runtime": "^1.11.3",
     "typescript": "^5.9.3",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.170.0"
   }
 }

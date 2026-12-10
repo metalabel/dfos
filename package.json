@@ -20,15 +20,15 @@
   },
   "pnpm": {
     "overrides": {
-      "@types/node": "26.6.10"
+      "@types/node": "26.6.11"
     }
   },
   "devDependencies": {
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "github-slugger": "^2.0.0",
-    "marked": "^18.3.0",
-    "prettier": "^3.10.1",
+    "marked": "^18.4.0",
+    "prettier": "^3.10.2",
     "turbo": "^2.11.13",
     "typescript": "^5.9.3",
     "typescript7": "npm:typescript@7.0.2"
