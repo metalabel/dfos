@@ -71,8 +71,8 @@
   },
   "devDependencies": {
     "@metalabel/dfos-protocol": "workspace:*",
-    "@types/node": "^26.6.10",
-    "hono": "^4.13.22",
+    "@types/node": "^26.6.11",
+    "hono": "^4.13.23",
     "tsup": "^9.0.0",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
