@@ -31,13 +31,13 @@
     "@metalabel/dfos-protocol": "workspace:*",
     "@metalabel/dfos-web-relay": "workspace:*",
     "multiformats": "^14.0.8",
-    "preact": "^11.2.0"
+    "preact": "^11.3.0"
   },
   "devDependencies": {
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
-    "fake-indexeddb": "^6.2.8",
-    "vite": "^8.4.1",
+    "fake-indexeddb": "^6.2.9",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2"
   }
 }
