@@ -67,12 +67,12 @@
   },
   "peerDependencies": {
     "@metalabel/dfos-protocol": "^0.55.1",
-    "hono": "^4.12.23"
+    "hono": "^4.12.23 || ^5.0.0"
   },
   "devDependencies": {
     "@metalabel/dfos-protocol": "workspace:*",
     "@types/node": "^26.6.12",
-    "hono": "^4.13.27",
+    "hono": "^5.0.3",
     "tsup": "^9.0.0",
     "tsx": "^4.23.16",
     "typescript": "^5.9.3",
