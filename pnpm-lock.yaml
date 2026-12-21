@@ -144,8 +144,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       hono:
-        specifier: ^4.13.27
-        version: 4.13.27
+        specifier: ^5.0.3
+        version: 5.0.3
       tsup:
         specifier: ^9.0.0
         version: 9.0.0(postcss@8.5.35)(tsx@4.23.16)(typescript@5.9.3)(yaml@2.9.1)
@@ -202,8 +202,8 @@ importers:
         specifier: workspace:*
         version: link:../dfos-protocol
       hono:
-        specifier: ^4.13.27
-        version: 4.13.27
+        specifier: ^5.0.3
+        version: 5.0.3
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^5.20261211.1
@@ -2120,9 +2120,9 @@ packages:
   hast-util-whitespace@3.0.0:
     resolution: {integrity: sha512-88JUN06ipLwsnv+dVn+OIYOvAuvBMy/Qoi6O7mQHxdPXpjy+Cd6xRkWwux7DKO+4sYILtLBRIKgsdpS2gQc7qw==}
 
-  hono@4.13.27:
-    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.3:
+    resolution: {integrity: sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==}
+    engines: {node: '>=22.12.0'}
 
   html-escaper@3.0.3:
     resolution: {integrity: sha512-RuMffC89BOWQoY0WKGpIhn5gX3iI54O6nRA0yC124NYVtzjmFWBIiFd8M0x+ZdX0P9R4lADg1mgP8C7PxGOWuQ==}
@@ -4775,7 +4775,7 @@ snapshots:
     dependencies:
       '@types/hast': 3.0.5
 
-  hono@4.13.27: {}
+  hono@5.0.3: {}
 
   html-escaper@3.0.3: {}
 
