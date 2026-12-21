@@ -37,7 +37,7 @@
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "fake-indexeddb": "^6.2.9",
-    "vite": "^8.4.2",
+    "vite": "^8.4.3",
     "vitest": "^5.1.2"
   }
 }
