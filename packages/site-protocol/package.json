@@ -16,15 +16,15 @@
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
     "@metalabel/dfos-protocol": "workspace:*",
-    "astro": "^7.5.1",
+    "astro": "^7.5.3",
     "github-slugger": "^2.0.0",
-    "marked": "^18.4.1",
-    "shiki": "^4.6.1"
+    "marked": "^18.4.4",
+    "shiki": "^4.8.2"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@emnapi/runtime": "^1.11.3",
     "typescript": "^5.9.3",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.177.0"
   }
 }
